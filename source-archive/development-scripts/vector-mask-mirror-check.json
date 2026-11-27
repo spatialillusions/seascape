@@ -1,0 +1,23 @@
+[
+  {
+    "name": "land.fgb",
+    "url": "https://data.openwaters.io/bathymetry/landmask/land.fgb",
+    "status": 206,
+    "content_range": "bytes 0-127/1358292496",
+    "signature_hex": "66676203666762018c06000028000000"
+  },
+  {
+    "name": "water.fgb",
+    "url": "https://data.openwaters.io/bathymetry/landmask/water.fgb",
+    "status": 206,
+    "content_range": "bytes 0-127/16293706456",
+    "signature_hex": "6667620366676201c406000024000000"
+  },
+  {
+    "name": "land-z8.tif",
+    "url": "https://data.openwaters.io/bathymetry/landmask/land-z8.tif",
+    "status": 206,
+    "content_range": "bytes 0-127/97303795",
+    "signature_hex": "49492b00080000001000000000000000"
+  }
+]

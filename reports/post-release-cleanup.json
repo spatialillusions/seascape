@@ -1,0 +1,25 @@
+﻿{
+    "status":  "complete",
+    "removed":  [
+                    {
+                        "path":  "work/scratch/tmp/chart-seqs-ne4kxfsf",
+                        "bytes":  13458823705
+                    },
+                    {
+                        "path":  "validation/assembly-tests/run-bmt11hud",
+                        "bytes":  63765680
+                    },
+                    {
+                        "path":  "validation/assembly-tests/run-hdhe1i26",
+                        "bytes":  130320942
+                    },
+                    {
+                        "path":  "validation/assembly-tests/run-j3ly0i6_",
+                        "bytes":  130351368
+                    }
+                ],
+    "bytes_removed":  13783261695,
+    "final_outputs_preserved":  true,
+    "raw_archives_source_runtime_support_and_regression_fixtures_preserved":  true,
+    "retained_golden_test":  "validation/assembly-tests/run-clugoev2"
+}

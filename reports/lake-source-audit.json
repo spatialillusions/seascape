@@ -1,0 +1,19 @@
+{
+  "source": "gldb",
+  "archive": "D:\\seascape-data\\raw\\gldb\\8f3dfecd6f205936_gldbv2.tar.gz",
+  "bytes": 10213316,
+  "sha256": "283e7b9ceaf7bec522a80ed80a55010bb03d361574e74b02e2ac8ecf9e318ef0",
+  "inventory_matches": [
+    {
+      "member": "LargeLakesWithBathymetry_v2.txt",
+      "line": "Vanern        Sweden          5648.0       58.903     13.595       27.0        106.0        5        "
+    },
+    {
+      "member": "LargeLakesWithBathymetry_v2.txt",
+      "line": "Vattern       Sweden          1856.0       58.320     14.560       39.9        128.0        2"
+    }
+  ],
+  "native_grid_arcseconds": 30,
+  "reference": "Depth below local lake surface; actual variable-depth components only. No modeled means/default fills.",
+  "caspian": "Inclusion requested; genuine source coverage and lake-level normalization must be verified separately."
+}

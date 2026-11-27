@@ -1,19 +1,32 @@
-data/
-work/
-output/
-dist/
-# pipeline stages + bundle output all write under pipelines/store/
-pipelines/store/
-# per-run scratch (logs + benchmarks) defaults to pipelines/tmp/
-pipelines/tmp/
+# Machine-local runtime, input derivatives and production checkpoints.
+/runtime/
+/work/
+/logs/
+/support/
+/coast-conversion/
+/launcher-check/
+/native-smoke/
+/stockholm-depth-test/
+/workflow-smoke/
+/tools/wheelhouse/
+/tools/*.exe
+
+# Generated regression runs; retain test source files only.
+/validation/*/
+/validation/*.tif
+/validation/*.fgb
+
+__pycache__/
+*.pyc
+node_modules/
 .venv/
-node_modules
-.envrc
-__pycache__
-.playwright-mcp
-pipelines/store
-pipelines/.snakemake/
-.snakemake
-.codegraph
-docs/perf/logs/
-.claude
+*.o
+*.d
+*.exe
+*.dll
+*.zip
+*.tar.gz
+*.tar.bz2
+*.7z
+*.pmtiles
+*.mapbundle

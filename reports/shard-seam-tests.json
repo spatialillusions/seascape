@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "zoom": 7,
+      "covered_samples": 15
+    },
+    {
+      "zoom": 8,
+      "covered_samples": 15
+    },
+    {
+      "zoom": 10,
+      "covered_samples": 15
+    },
+    {
+      "zoom": 13,
+      "covered_samples": 15
+    }
+  ],
+  "scope": "Known-ocean fill coverage on and either side of the two-shard seam, including overview transition"
+}

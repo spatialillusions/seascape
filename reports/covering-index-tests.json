@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "covering_stems": 65536,
+  "brute_force_equivalent_queries": 60,
+  "indexed_benchmark_queries": 10000,
+  "indexed_seconds": 2.7733663000399247,
+  "correctness_seconds": 52.85719889996108,
+  "cache_invalidation": true
+}

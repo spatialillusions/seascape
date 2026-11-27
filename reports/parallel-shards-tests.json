@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "actual_coordinator_peak_workers": 8,
+  "synthetic_shards_completed": 8,
+  "completed_shards_reused_on_resume": 8,
+  "explicit_8_and_12_override_old_4_slot_heuristic": true,
+  "auto_mode_retains_old_heuristic": true,
+  "invalid_values_rejected": true,
+  "production_bathymetry_not_run": true
+}

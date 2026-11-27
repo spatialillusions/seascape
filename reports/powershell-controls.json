@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "status_command": true,
+  "stop_marker": true,
+  "powershell_parse_errors": 0
+}

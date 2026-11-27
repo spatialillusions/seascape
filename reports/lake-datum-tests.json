@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": {
+    "vanern": true,
+    "vattern": true,
+    "caspian_datum": true,
+    "outside_datum": true
+  },
+  "reference": "Historical GEBCO Caspian lake surface -28m MSL, not current water level"
+}

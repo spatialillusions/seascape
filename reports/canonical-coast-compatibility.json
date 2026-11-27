@@ -1,0 +1,10 @@
+{
+  "status": "compatible_pilot_only",
+  "snapshot": "planet-261026",
+  "source_manifest": "D:\\nautical-charts\\research\\coastline-review\\canonical-pilot\\manifest.json",
+  "land_fgb": "D:\\seascape-world\\support\\coastline-pilot\\land.fgb",
+  "land_sha256": "5e0961923e20802ef2e76403fcabafeddc4cef7074eb73fd745227e29eb2c802",
+  "boundary_identity": true,
+  "world_ready": false,
+  "note": "EPSG3857 vector mask can be consumed; global assembly and shared tile generalization remain pending."
+}

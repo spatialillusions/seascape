@@ -1,0 +1,28 @@
+{
+  "status": "investigated",
+  "completed_shards": 4465,
+  "empty_shards": 1045,
+  "shard_archive_bytes": 4346947693,
+  "addressed_high_zoom_tiles": 53338620,
+  "header_zoom_ranges": {
+    "8-13": 3419,
+    "11-13": 1
+  },
+  "shard_root_regions_disjoint": true,
+  "covered_fraction_of_mercator_world": 1.0,
+  "inspection": "Frozen completion receipts and archive sizes/headers; quadtree-root disjointness. No full tile-directory or payload checksum scan in this inspection.",
+  "high_zoom_join": "Existing pmtiles merge copies encoded tile payloads without GeoJSON/Tippecanoe",
+  "stalled_step": "bundle-shallow --stable: builds global z0-7 overview from retained coarse FlatGeobuf geometry",
+  "global_geojson_sequences": {
+    "contours.geojsons": 3511316020,
+    "depare.geojsons": 9210395910,
+    "ocean.geojsons": 652911579,
+    "soundings.geojsons": 84200196
+  },
+  "global_geojson_bytes": 13458823705,
+  "shallow_archive_exists": false,
+  "estimated_windows_merge_command_characters": 241747,
+  "windows_merge_command_requires_batching": true,
+  "completed_archives_modified": false,
+  "production_code_modified": false
+}

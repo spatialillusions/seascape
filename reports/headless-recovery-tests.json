@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "actual_failed_merge_batches_completed": 8,
+  "compressed_tile_payloads_compared": 12360,
+  "background_cluster_verify_validation_package_passed": true,
+  "mapbundle_crc_passed": true,
+  "invalid_parent_stdin": true,
+  "background_no_window_launch_tested": true,
+  "missing_stdin_panic_reproduced": true,
+  "explicit_pipe_input_preserved": true,
+  "geometry_and_overview_jobs_not_rerun": true,
+  "world_build_not_started": true
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://osmdata.openstreetmap.de/download/land-polygons-split-4326.zip",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&prefix=release%2F2026-10-21.0%2Ftheme%3Dbase%2Ftype%3Dwater%2F&max-keys=1",
+    "status": 200,
+    "bytes": null,
+    "contains_objects": true
+  },
+  {
+    "url": "https://vdatum.noaa.gov/download/data/vdatum_all_20250917.zip",
+    "status": 200,
+    "bytes": "3244167494"
+  },
+  {
+    "url": "https://cdn.proj.org/fr_ign_RAF20.tif",
+    "status": 200,
+    "bytes": "342920"
+  }
+]

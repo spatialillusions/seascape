@@ -1,0 +1,249 @@
+{
+  "source": "D:\\nautical-charts\\coastline\\source\\planet-261026-plus-osm-correction.gpkg",
+  "sha256": "85afd02031935979210a058ae32424fffd4f842f42cfb871418190f8513d5f91",
+  "read_only": true,
+  "spatial_index_used": false,
+  "header_envelope_used": false,
+  "scanned_features": 833651,
+  "seconds": 48.83820724487305,
+  "all_samples_passed": true,
+  "samples": [
+    {
+      "name": "North America",
+      "lon": -100,
+      "lat": 40,
+      "expected_land": true,
+      "xy": [
+        -11131949.079327356,
+        4865942.279503176
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "South America",
+      "lon": -60,
+      "lat": -10,
+      "expected_land": true,
+      "xy": [
+        -6679169.447596414,
+        -1118889.9748579601
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "Canada",
+      "lon": -120,
+      "lat": 50,
+      "expected_land": true,
+      "xy": [
+        -13358338.895192828,
+        6446275.841017158
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "Chile",
+      "lon": -70,
+      "lat": -30,
+      "expected_land": true,
+      "xy": [
+        -7792364.355529149,
+        -3503549.8435043744
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "Europe",
+      "lon": 10,
+      "lat": 48,
+      "expected_land": true,
+      "xy": [
+        1113194.9079327357,
+        6106854.834885075
+      ],
+      "candidates": [
+        261880
+      ],
+      "exact": [
+        {
+          "fid": 261880,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -1057600.3178340602,
+            140907.48263812382,
+            20037508.342789244,
+            14222102.774917208
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "Pacific",
+      "lon": -140,
+      "lat": 0,
+      "expected_land": false,
+      "xy": [
+        -15584728.711058298,
+        -7.081154551613622e-10
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": false,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": false,
+      "passed": true
+    },
+    {
+      "name": "Atlantic",
+      "lon": -30,
+      "lat": 0,
+      "expected_land": false,
+      "xy": [
+        -3339584.723798207,
+        -7.081154551613622e-10
+      ],
+      "candidates": [],
+      "actual_land": false,
+      "passed": true
+    },
+    {
+      "name": "Lake Superior",
+      "lon": -87,
+      "lat": 47.5,
+      "expected_land": true,
+      "xy": [
+        -9684795.6990148,
+        6024072.119373783
+      ],
+      "candidates": [
+        520752
+      ],
+      "exact": [
+        {
+          "fid": 520752,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -18715534.72061719,
+            -7150510.032754551,
+            -3873141.0691850996,
+            11753829.00300376
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    },
+    {
+      "name": "Lake Baikal",
+      "lon": 108,
+      "lat": 53.5,
+      "expected_land": true,
+      "xy": [
+        12022505.005673544,
+        7076025.276180581
+      ],
+      "candidates": [
+        261880
+      ],
+      "exact": [
+        {
+          "fid": 261880,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -1057600.3178340602,
+            140907.48263812382,
+            20037508.342789244,
+            14222102.774917208
+          ]
+        }
+      ],
+      "actual_land": true,
+      "passed": true
+    }
+  ]
+}

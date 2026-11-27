@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "all_deep",
+    "exact_500_retained",
+    "shallow_halo_retained",
+    "nodata_rejected",
+    "incomplete_coverage_rejected",
+    "island_rejected",
+    "overlapping_shallow_survey_retained"
+  ]
+}

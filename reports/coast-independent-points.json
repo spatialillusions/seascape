@@ -1,0 +1,74 @@
+{
+  "source": "D:\\nautical-charts\\coastline\\source\\planet-261026-coastline-strict.gpkg",
+  "read_only": true,
+  "spatial_index_used": false,
+  "scanned_features": 833650,
+  "seconds": 7.615089178085327,
+  "samples": [
+    {
+      "name": "North America",
+      "lon": -100,
+      "lat": 40,
+      "xy": [
+        -11131949.079327356,
+        4865942.279503176
+      ],
+      "candidates": []
+    },
+    {
+      "name": "South America",
+      "lon": -60,
+      "lat": -10,
+      "xy": [
+        -6679169.447596414,
+        -1118889.9748579601
+      ],
+      "candidates": []
+    },
+    {
+      "name": "Canada",
+      "lon": -120,
+      "lat": 50,
+      "xy": [
+        -13358338.895192828,
+        6446275.841017158
+      ],
+      "candidates": []
+    },
+    {
+      "name": "Chile",
+      "lon": -70,
+      "lat": -30,
+      "xy": [
+        -7792364.355529149,
+        -3503549.8435043744
+      ],
+      "candidates": []
+    },
+    {
+      "name": "Europe",
+      "lon": 10,
+      "lat": 48,
+      "xy": [
+        1113194.9079327357,
+        6106854.834885075
+      ],
+      "candidates": [
+        261880
+      ],
+      "exact": [
+        {
+          "fid": 261880,
+          "valid": true,
+          "covers": true,
+          "bounds": [
+            -1057600.3178340602,
+            140907.48263812382,
+            20037508.342789244,
+            14222102.774917208
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-11-25T10:55:20.951713+00:00",
+  "mapbundle": "work/output/world-depth.mapbundle",
+  "bytes": 4553419308,
+  "sha256": "b8898bf95d3f1e75ef6f5f108c1f7b805d985ad3898a352c325cc5167a4c712d",
+  "pmtiles": "work/state/store/bundle/vector.pmtiles",
+  "pmtiles_bytes": 4546455147,
+  "pmtiles_sha256": "954b1665d7b4227862ac99ec6953fe031bb3bbcdc0257faa6c285118368c04fa",
+  "addressed_tiles": 53353498,
+  "unique_payloads_validated": 5258019,
+  "max_stored_zoom": 13,
+  "source_soundings_audited": 17280569,
+  "source_shards": 4465,
+  "overview_jobs": 341,
+  "all_payloads_and_zoom_contexts_validated": true,
+  "embedded_pmtiles_hash_matches_validated_archive": true,
+  "depth_cutoff_m": 500,
+  "pinned_mapbundle_reader_validation": "reports/world-mapbundle-reader.json",
+  "build_fingerprint": "bff57893c1c89eb13c63e2136ac1fcaf7021988ce1e329b3be9fe2d22ad09151",
+  "background_launch_repair": "reports/headless-recovery.json"
+}

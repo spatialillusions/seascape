@@ -1,0 +1,10 @@
+{
+    "name": "EMODnet Bathymetry 2024 DTM",
+    "producer": "EMODnet Bathymetry Consortium",
+    "website": "https://emodnet.ec.europa.eu/en/bathymetry",
+    "license": "CC-BY 4.0",
+    "datum": "LAT",
+    "unpack": "zip:*.tif",
+    "land_clamp": true,
+    "crs": "EPSG:4326"
+}

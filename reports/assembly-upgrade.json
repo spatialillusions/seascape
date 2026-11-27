@@ -1,0 +1,11 @@
+{
+  "status": "ready_to_resume_assembly",
+  "completed_shards_preserved": 4465,
+  "old_fingerprint": "90b5a55c8335067e69d856d05e40ca3651f615c49eeaebc7b6f0a969027e66b2",
+  "new_fingerprint": "cd907f7dbb3360d1eb4a82d8501e396451a50450b39bbdab49d1b2120f736590",
+  "raw_archive_modified": false,
+  "high_zoom_tile_payloads_modified": false,
+  "automatic_world_restart": false,
+  "tests": "reports/assembly-tests.json",
+  "backup": "validation/assembly-before"
+}

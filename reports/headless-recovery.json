@@ -1,0 +1,15 @@
+{
+  "status": "ready_to_resume_merge",
+  "old_fingerprint": "fbc4e2e7f0d6ec7ff366c68577ba6c19f4619589392cbd2ae8534cce9caf0024",
+  "new_fingerprint": "bff57893c1c89eb13c63e2136ac1fcaf7021988ce1e329b3be9fe2d22ad09151",
+  "completed_shards_preserved": 4465,
+  "completed_preparations_preserved": 4465,
+  "completed_overviews_preserved": 341,
+  "geometry_recipe_unchanged": true,
+  "recovered_merge_batches": 8,
+  "raw_archive_modified": false,
+  "high_zoom_archives_modified": false,
+  "automatic_world_restart": false,
+  "tests": "reports/headless-recovery-tests.json",
+  "backup": "validation/headless-recovery-before"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fixture": "validation/precision-failure/arctic-precision-regression.wkb",
+  "bytes": 5176738,
+  "sha256": "02789efa600090d04affda074d004e9b1c607dbed6030b923dc908acacfa5a92",
+  "grid_m": 152.8740565703525,
+  "source_layer": "depare",
+  "input_valid": true,
+  "original_exception_reproduced": "TopologyException: side location conflict at -12435234.383602183 11880148.684195234. This can occur if the input geometry is invalid.",
+  "repaired_output_byte_identical_to_valid_input": true
+}

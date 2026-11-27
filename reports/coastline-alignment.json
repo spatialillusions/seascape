@@ -1,0 +1,23 @@
+{
+  "status": "investigation; shared coastline contract required before world release",
+  "nautical_thread": "01a19ce4-3ede-76c0-befd-948a1c533f0a",
+  "confirmed_from_local_files": {
+    "nautical_archive_validation": "E:/nautical-charts/output/nautical-planet.mapbundle.validation.json",
+    "stored_minzoom": 0,
+    "stored_maxzoom": 13,
+    "possible_zoom_levels": 14,
+    "nautical_coastline": "natural=coastline OSM ways; starts z7; 16px buffer",
+    "nautical_snapshot": "planet-261026.osm.pbf",
+    "depth_maxzoom": 13,
+    "depth_tile_extent": 4096,
+    "depth_coastline": "separately published OSM land mask; raster boundary anchoring then vector sea intersection"
+  },
+  "diagnosis_limits": "Different boundary paths confirmed. Screenshot-specific displacement has not yet been measured. Same zoom does not imply equal geometry; vector intersection cannot restore a gap outside the raster-derived band.",
+  "proposed_contract": [
+    "Use one immutable OSM coastline snapshot and common polygon topology for land mask and nautical shoreline.",
+    "Match per-zoom generalization and tile coordinate quantization for shared boundary segments.",
+    "Preserve exact vector coastline during final depth partition construction; smooth internal depth boundaries, not the common coastline.",
+    "Keep source-valued soundings and actual bathymetry resolution; do not infer coastal sounding values from shoreline geometry.",
+    "Measure shore-to-partition boundary displacement, gaps and overlaps at z13 and closer display overzooms before the world release."
+  ]
+}

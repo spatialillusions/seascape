@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "fingerprint": "0bd2d8168b602b4da0c76b306c61ddcf121f78b85dfb8dabcb1541ac46844e66",
+  "shards": 2,
+  "powershell_launcher": true,
+  "duplicate_start_rejected": true,
+  "stop_resume": true,
+  "completed_shards_reused": 1,
+  "source_cache_retired": true,
+  "zip_store_crc_passed": true,
+  "work": "D:\\seascape-world\\validation\\world-integration"
+}

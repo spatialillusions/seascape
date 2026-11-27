@@ -1,0 +1,13 @@
+{
+  "assets": 11785,
+  "complete": 11785,
+  "bytes": 498324458412,
+  "sources": 34,
+  "missing": [],
+  "wrong_size": [],
+  "stored_path_examples": [
+    "E:\\seascape-data\\raw\\gebco\\e3b0aebc971d0b3c_gebco_2026_geotiff.zip",
+    "E:\\seascape-data\\raw\\emodnet\\9d215a4bb8af58bf_A1_2024.tif.zip",
+    "E:\\seascape-data\\raw\\emodnet\\74add02ecf0e2514_A2_2024.tif.zip"
+  ]
+}

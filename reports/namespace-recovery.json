@@ -1,0 +1,17 @@
+{
+  "status": "ready_to_resume",
+  "created_utc": "2026-11-12T06:47:36.592702+00:00",
+  "reason": "Only Windows filesystem/shell transport changed; bathymetry algorithms, settings and source inputs unchanged",
+  "old_fingerprint": "62e07a9a3f7581d0b8ea971b5cb78f03da12913026129be5871753b63d6e6666",
+  "new_fingerprint": "388f2311cb1631724b47db215ec76d306dc0a15275516f9deb7aa4fc19061d68",
+  "changed_runtime_file": "tools/sitecustomize.py",
+  "old_adapter_sha256": "ce34f4a7cbe4613a0b6b7b5140e504864264c01e778ec2250be26be0636910a6",
+  "new_adapter_sha256": "b37f210045b8040fff8b845ad4024675613f3f7811c6e54508dd64fe9c141e9d",
+  "completed_shards_preserved": 1,
+  "planned_shards": 4465,
+  "pending_shards": 4464,
+  "required_prepared_files_present": 6612,
+  "original_metadata_backup": "D:\\seascape-world\\validation\\windows-namespace\\before",
+  "raw_archive_modified": false,
+  "automatic_world_restart": false
+}

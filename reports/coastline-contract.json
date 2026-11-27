@@ -1,0 +1,16 @@
+{
+  "status": "pending",
+  "reason": "World depth generation must use the same frozen coastline geometry as the OSM nautical build.",
+  "nautical_thread": "01a19ce4-3ede-76c0-befd-948a1c533f0a",
+  "required_snapshot": "Shared master assembled from planet-261026 using established osmcoastline; any verified source correction must be separately pinned and the composite provenance declared.",
+  "rejected_master_sha256": "3014ca9c19baa09abe433bd2af7c610b06b2aed80becac96579202841d78b3a1",
+  "current_blocker": "Corrected master passed independent full-WKB coverage checks; encoded shoreline/depth alignment against the small Stockholm reference MapBundle is still pending.",
+  "candidate_master_sha256": "85afd02031935979210a058ae32424fffd4f842f42cfb871418190f8513d5f91",
+  "water_domain": "Include seas, oceans, and large lakes with genuine bathymetry, explicitly Caspian, Vänern and Vättern. Unknown depths remain transparent. Lake boundaries are a separate shared domain artifact.",
+  "required_validation": [
+    "Common land polygon and nautical shoreline topology, with artifact hashes and provenance",
+    "Compatible per-zoom generalization and vector quantization",
+    "Baltic boundary gap/overlap checks at z13 and closer display zooms"
+  ],
+  "baltic_pilot": "Stopped at explicit user request; preserve completed work and verify depth against the new small nautical reference MapBundle before resuming larger builds."
+}

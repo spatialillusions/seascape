@@ -1,0 +1,27 @@
+{
+  "status": "ready_to_resume",
+  "created_utc": "2026-11-13T07:19:39.380274+00:00",
+  "completed_shards_preserved": 78,
+  "planned_shards": 4465,
+  "pending_shards": 4387,
+  "required_prepared_files_present": 6612,
+  "old_fingerprint": "388f2311cb1631724b47db215ec76d306dc0a15275516f9deb7aa4fc19061d68",
+  "new_fingerprint": "22e6a387250a52583fdea0ebd67ee390b2fb771b736d3e8d3dfc251a618080bf",
+  "changed_files": [
+    "Status.ps1",
+    "repo/pipelines/deep_fast.py",
+    "repo/pipelines/utils.py",
+    "tools/atomic_files.py",
+    "tools/launch_world.py",
+    "tools/world_build.py"
+  ],
+  "source_and_render_settings_unchanged": true,
+  "completed_output_bytes_unchanged": true,
+  "raw_archive_modified": false,
+  "automatic_world_restart": false,
+  "migration_reason": "Windows telemetry reliability and output-equivalent proven-empty/deep shortcuts",
+  "backup": "D:\\seascape-world\\validation\\status-recovery-before",
+  "prior_completed_deep_shortcuts": 0,
+  "deep_path": "native merged mosaic proof before blur/contours/soundings; anonymous white ocean",
+  "land_path": "empty effective-water proof before mosaic/blur/contours/soundings; no tile payload"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks": [
+    "land_worker_skips_mosaic_blur_contours_soundings_and_stores_no_payload",
+    "deep_worker_skips_blur_contours_soundings_and_encodes_anonymous_white_only"
+  ]
+}

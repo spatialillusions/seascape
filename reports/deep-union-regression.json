@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "fixtures": [
+    {
+      "input": "store/depare/6-33-16-10-t11.fgb",
+      "features": 1
+    },
+    {
+      "input": "store/depare/6-33-16-10-t13.fgb",
+      "features": 1
+    },
+    {
+      "input": "store/depare/6-33-16-10-t4.fgb",
+      "features": 1
+    },
+    {
+      "input": "store/depare/6-33-16-10-t6.fgb",
+      "features": 1
+    },
+    {
+      "input": "store/depare/6-33-16-10-t7.fgb",
+      "features": 1
+    },
+    {
+      "input": "store/depare/6-33-16-10-t9.fgb",
+      "features": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "original_failure_reproduced": true,
+  "actual_source": "D:\\seascape-world\\work\\state\\store\\source\\gebco\\gebco_2026_n0.0_s-90.0_w-180.0_e-90.0_geotiff.tif",
+  "gdalbuildvrt_passed": true,
+  "real_source_pixels_read": 256,
+  "path_cases": 4
+}

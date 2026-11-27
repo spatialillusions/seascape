@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "normal_geometries_byte_identical": 240,
+  "injected_exception_preserves_exact_polygon_and_hole": true,
+  "sounding_point_coordinates_unchanged": true,
+  "actual_failed_job_passed": true,
+  "actual_fallback_exercised": true,
+  "prepared_features_validated": 13782,
+  "repaired_cell_overview_encoded_and_validated": true,
+  "repaired_case_addressed_tiles": 76,
+  "successful_preparation_checkpoints_to_preserve": 176,
+  "actual_failed_job_receipt": [
+    {
+      "path": "assembly/prepared/4-3-3/ocean.fgb",
+      "bytes": 42870920,
+      "sha256": "d165c3a7bbf6257cab5eacf7fa69745d036c729954fe235c4e218108b0e86ce8"
+    },
+    {
+      "path": "assembly/prepared/4-3-3/depare.fgb",
+      "bytes": 61971920,
+      "sha256": "7765803b832cada300f44450bf3f4f5ee7208073c9d8c6f2bcdaf4117d77d8c1"
+    },
+    {
+      "path": "assembly/prepared/4-3-3/contours.fgb",
+      "bytes": 36387728,
+      "sha256": "8ef572d0c672831a96cda4aacf3cfe5ba8b1ece8ea2ca22b8f2a92e7ee48123e"
+    },
+    {
+      "path": "assembly/prepared/4-3-3/soundings.fgb",
+      "bytes": 1583768,
+      "sha256": "d80db572e7d02cc2ad67f14ee5baee1a32e8a5315bcc2ae5e237305f90458954"
+    },
+    {
+      "path": "assembly/prepared/4-3-3/summary.json",
+      "bytes": 131,
+      "sha256": "de7c45442971edb86a496c6661b4adf58edb9058c291c2d787232240efa5e069"
+    }
+  ],
+  "world_build_not_started": true
+}

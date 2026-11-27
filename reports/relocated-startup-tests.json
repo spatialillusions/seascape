@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "kit": "E:\\seascape-relocation-test-20261111\\seascape-world",
+  "original_root": "D:\\seascape-world",
+  "checks": [
+    "missing_python_logged_before_python",
+    "preflight_failure_logged",
+    "dead_controller_not_reported_as_started",
+    "default_workdir_and_diagnostics_only",
+    "relocated_two_shard_powershell_stop_resume_and_package",
+    "resolved_execution_paths_on_relocated_volume",
+    "diagnostic_zip_readable_no_raw_data"
+  ],
+  "scope": "Second-volume relocated fixture, real portable runtime and canonical marine coast; one test archive asset and empty inland mask; not a planet data run"
+}

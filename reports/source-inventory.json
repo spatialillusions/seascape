@@ -1,0 +1,274 @@
+[
+  {
+    "source": "cudem",
+    "assets": 1382,
+    "bytes": 202679607143,
+    "raw": null,
+    "unpack": null,
+    "datum": "navd88_chart"
+  },
+  {
+    "source": "litto3d_bretagne",
+    "assets": 339,
+    "bytes": 191123695066,
+    "raw": null,
+    "unpack": "asc-tile:*_MNT5M_*.asc",
+    "datum": "ign69_zh"
+  },
+  {
+    "source": "noaa_s102",
+    "assets": 5210,
+    "bytes": 17287649253,
+    "raw": true,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "emodnet",
+    "assets": 58,
+    "bytes": 11430975841,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "cudem_pacific_hawaii",
+    "assets": 133,
+    "bytes": 10116109450,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "uk_surfzone",
+    "assets": 1301,
+    "bytes": 9480116978,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "nz_coastal",
+    "assets": 423,
+    "bytes": 8330894544,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "infomar_10m",
+    "assets": 1,
+    "bytes": 5534633474,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "noaa_estuarine",
+    "assets": 69,
+    "bytes": 5118587058,
+    "raw": null,
+    "unpack": "netcdf",
+    "datum": null
+  },
+  {
+    "source": "gsc_pacific",
+    "assets": 23,
+    "bytes": 4454881730,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "gebco",
+    "assets": 1,
+    "bytes": 4241629269,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "gbr30",
+    "assets": 1,
+    "bytes": 3779796743,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "uk_cco",
+    "assets": 762,
+    "bytes": 3636123075,
+    "raw": null,
+    "unpack": "asc-tile",
+    "datum": null
+  },
+  {
+    "source": "batnas",
+    "assets": 96,
+    "bytes": 3458330156,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "infomar_25m",
+    "assets": 1,
+    "bytes": 3222103419,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "uk_multibeam",
+    "assets": 192,
+    "bytes": 2847265201,
+    "raw": null,
+    "unpack": "asc-tile",
+    "datum": null
+  },
+  {
+    "source": "ausbathytopo",
+    "assets": 1,
+    "bytes": 2803352338,
+    "raw": null,
+    "unpack": "zip:*.tif",
+    "datum": null
+  },
+  {
+    "source": "uk_cco_doris",
+    "assets": 48,
+    "bytes": 1460468199,
+    "raw": null,
+    "unpack": "asc-tile",
+    "datum": null
+  },
+  {
+    "source": "cudem_pacific_samoa",
+    "assets": 14,
+    "bytes": 1218457551,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "dgm_w",
+    "assets": 16,
+    "bytes": 1047006011,
+    "raw": null,
+    "unpack": "zip:*.tif!1",
+    "datum": "dgm_w_lowwater"
+  },
+  {
+    "source": "cudem_pacific_cnmi",
+    "assets": 10,
+    "bytes": 950753695,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "lac_neuchatel",
+    "assets": 1,
+    "bytes": 723407650,
+    "raw": null,
+    "unpack": "asc-mosaic",
+    "datum": null
+  },
+  {
+    "source": "swiobc",
+    "assets": 1,
+    "bytes": 711168782,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "kartverket_50m",
+    "assets": 1683,
+    "bytes": 701032661,
+    "raw": null,
+    "unpack": "zip:*.tif!1",
+    "datum": null
+  },
+  {
+    "source": "cudem_pacific_guam",
+    "assets": 6,
+    "bytes": 685418267,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "lac_leman",
+    "assets": 1,
+    "bytes": 408778215,
+    "raw": null,
+    "unpack": "asc-mosaic",
+    "datum": null
+  },
+  {
+    "source": "great_lakes",
+    "assets": 5,
+    "bytes": 220903495,
+    "raw": null,
+    "unpack": "tar.gz:*_lld.tif!1",
+    "datum": null
+  },
+  {
+    "source": "gsc_atlantic",
+    "assets": 1,
+    "bytes": 210813686,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "bodensee",
+    "assets": 1,
+    "bytes": 152868394,
+    "raw": null,
+    "unpack": "asc-mosaic",
+    "datum": null
+  },
+  {
+    "source": "ddm",
+    "assets": 1,
+    "bytes": 134506488,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "vaklodingen",
+    "assets": 1,
+    "bytes": 101971218,
+    "raw": null,
+    "unpack": null,
+    "datum": null
+  },
+  {
+    "source": "african_great_lakes",
+    "assets": 1,
+    "bytes": 24400301,
+    "raw": null,
+    "unpack": "7z:*_ras.tif",
+    "datum": null
+  },
+  {
+    "source": "lake_tahoe",
+    "assets": 1,
+    "bytes": 16539745,
+    "raw": null,
+    "unpack": "e00",
+    "datum": null
+  },
+  {
+    "source": "gldb",
+    "assets": 1,
+    "bytes": 10213316,
+    "raw": null,
+    "unpack": "gldb",
+    "datum": null
+  }
+]

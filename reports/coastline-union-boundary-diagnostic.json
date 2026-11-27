@@ -1,0 +1,53 @@
+{
+  "status": "confirmed_nautical_internal_component_edge",
+  "observed_utc": "2026-11-25T12:05:36.526304+00:00",
+  "reference_mask_at_inspection": "E:\\nautical-charts\\research\\stockholm-reference\\landmask-3857.geojson",
+  "reference_mask_sha256": "0028164d46a10c741222c10dc758c1352a7af9a836d64b9cf80799792e238dd7",
+  "combined_proof_sha256": "13a423c51b9e432a2c243f799564c68c206fce4bbced7d80e9c78543194e6d5d",
+  "zoom": 13,
+  "sample_projected_xy": [
+    2115878.4608618696,
+    8261329.543333219
+  ],
+  "sample_lonlat": [
+    19.00725960731506,
+    59.37246247858744
+  ],
+  "distance_to_dissolved_land_boundary_projected_m": 49.09507228821893,
+  "distance_to_all_original_polygon_rings_projected_m": 0.21148600105968807,
+  "sample_inside_effective_land": true,
+  "reference_polygon_features": 1765,
+  "dissolved_land_valid": true,
+  "explanation": "Nautical boundary extraction retains individual component rings inside the union of overlapping land polygons. The previous ring-by-ring test can pass these edges; the depth water mask uses dissolved effective land.",
+  "required_action": "Derive nautical shoreline from the effective union boundary; preserve original canonical master and completed depth. Retain strict bidirectional checks and small islands.",
+  "owner_chat": "OSM Seacharts generation",
+  "world_conversion_gate": "Do not start nautical tile conversion until corrected shoreline proof passes. Input hashing may continue.",
+  "depth_release_unchanged": true,
+  "resolution": {
+    "status": "corrected_nautical_reference_passed",
+    "checked_utc": "2026-11-25T12:41:14.669950+00:00",
+    "proof_at_inspection": "E:\\nautical-charts\\integration-tests\\corrected-alignment\\encoded-alignment.json",
+    "proof_sha256": "0eab4cfcedd655519eb29aa6bc10c29a1d7679555c3c1c71d80f3830b41e7d81",
+    "nautical_pmtiles_sha256": "fa38d30e0d8bd08a99ed1a8a813f15b2fd8769e3e33d2b6ea29a7aecfd96e2d3",
+    "zoom_checks": [
+      {
+        "zoom": 11,
+        "source_to_nautical_max_projected_m": 5.222581951302476,
+        "nautical_to_source_max_projected_m": 3.758157263974793,
+        "depth_fill_inside_land_beyond_tolerance_m2": 0.0,
+        "depth_contour_inside_land_beyond_tolerance_m": 0.0,
+        "passes": true
+      },
+      {
+        "zoom": 13,
+        "source_to_nautical_max_projected_m": 1.2641045431890037,
+        "nautical_to_source_max_projected_m": 1.264117675169769,
+        "depth_fill_inside_land_beyond_tolerance_m2": 0.0,
+        "depth_contour_inside_land_beyond_tolerance_m": 0.0,
+        "passes": true
+      }
+    ],
+    "depth_unchanged": true,
+    "limits": "Corrected regional proof passed; new worldwide conversion/publication is a separate pending stage. Source-depth coverage gaps remain explicitly reported in the proof."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "implemented; selected-lake and datum regression checks passed",
+  "include": "Seas, oceans, and large lakes with genuine bathymetric source data",
+  "explicit_examples": ["Caspian Sea", "Vänern", "Vättern"],
+  "unknown_depth": "Transparent; do not substitute global land elevation, modeled mean depth, or default lake depth for bathymetry",
+  "lake_datum": "Depth below the source lake-water reference surface; normalize documented elevations before contouring",
+  "geometry": "Shared canonical marine coastline plus separately pinned selected-lake boundaries; lake domain selection must not modify the shared coastline",
+  "rendering": "Agreed contour levels, 500 m contour/sounding cutoff, blue 0–5/5–30 m fills and explicit white deeper bands apply equally to included lakes",
+  "known_source": {
+    "source": "gldb",
+    "native_grid_arcseconds": 30,
+    "includes": ["vanern", "vattern"],
+    "normalization": "Source describes depth below local lake surface, negate to pipeline elevation convention",
+    "limitation": "Coarse bathymetry; detailed shoreline geometry must not be represented as detailed measured depths"
+  }
+}

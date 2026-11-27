@@ -1,0 +1,14 @@
+{
+  "status": "ready_to_resume",
+  "old_fingerprint": "ee626a0a901e26ad24118570319be6a9994254d1f2aee4bcfea4b41a4276e145",
+  "new_fingerprint": "90b5a55c8335067e69d856d05e40ca3651f615c49eeaebc7b6f0a969027e66b2",
+  "completed_shards_preserved": 282,
+  "total_shards": 4465,
+  "pending_shards": 4183,
+  "default_parallel_shards": 8,
+  "geometry_and_depth_algorithms_changed": false,
+  "raw_archive_modified": false,
+  "automatic_world_restart": false,
+  "tests": "reports/parallel-shards-tests.json",
+  "backup": "validation/parallel-shards-before"
+}

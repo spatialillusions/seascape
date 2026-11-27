@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tiles_compared": 214042,
+  "all_tile_addresses_identical": true,
+  "all_decoded_mvt_payloads_identical": true,
+  "compression_only_examples": []
+}

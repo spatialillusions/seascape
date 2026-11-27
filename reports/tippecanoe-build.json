@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/felt/tippecanoe/tree/0badb242bea6f77c8e388898868801f3f3a9088b",
+  "orphan_hole_fix": "remove_ring_and_points instead of throwing, matching the Linux image",
+  "cygwin_build_flags": "-D_GNU_SOURCE -std=c++17 -O3; make -j2",
+  "files": {
+    "tippecanoe.exe": "cf93f9d34536dc87f284e612e522a9665a1cf0a75b1ca64efe3c67466a920550",
+    "tippecanoe-decode.exe": "e7a3e47701e383ffd0a7e8f8a53a473b0825fc4f6124696892e08bbb0fbb2565",
+    "cygstdc++-6.dll": "efc0eb3ba310a36020cd170309877c0bb6e8da3acf900bcac9e7057fa4947744",
+    "cygsqlite3-0.dll": "bcac1aeaaef6f2c94f786c50f7aafc9a0b917895b252d9bd3671bb0918eb2a89",
+    "cygwin1.dll": "5bcb5bd390665792c5e597bcc569caa9bfb942ef7946014eb60dcef0fcf586a6",
+    "cyggcc_s-seh-1.dll": "1c8b130f7576c46a4c5361aa1fbf7c2e0af8c81901b884a7fb7429535071a823",
+    "cygz.dll": "ccf9b16cefc6cb150bba3d30fb493c693eedf4551cd2d1cf011ed3f5e863b8ac",
+    "tippecanoe-enumerate.exe": "0ddba080543ae8f26d9667de2b488e290be9cd74336cd3dc9aba3482b5c431b9"
+  },
+  "windows_index_io_patch": {
+    "source_directory": "source-archive/native-runtime-build/tippecanoe",
+    "method": "Cygwin-only serialized seek/read/write on existing index handle; sorting unchanged",
+    "chunk_bytes": 1048576,
+    "transient_error_retry_seconds": 30,
+    "header_sha256": "1cd1e6a5f4c7a6de7a9cd45763bfba1f7d2687cd9c96e571e8249f00289283fa",
+    "main_cpp_sha256": "12d2b3e8f3095d61b56d82b0eb890c63cecee9604a337323e9e3e00a37a00fb8",
+    "stress_threads": [
+      4,
+      30
+    ]
+  }
+}

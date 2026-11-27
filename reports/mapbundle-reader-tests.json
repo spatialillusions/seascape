@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "reader": "Pinned MapBundle protocol",
+  "max_zoom": 13,
+  "tile_bytes": 544,
+  "local_glyph_bytes": 76044,
+  "transparent_land_style": true
+}

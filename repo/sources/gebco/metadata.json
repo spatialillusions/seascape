@@ -1,0 +1,10 @@
+{
+    "name": "GEBCO 2026 Grid (ice surface elevation)",
+    "producer": "GEBCO Compilation Group / BODC",
+    "website": "https://www.gebco.net/",
+    "license": "public domain",
+    "unpack": "zip:*.tif",
+    "land_clamp": true,
+    "offset_surface": "gebco_caspian",
+    "crs": "EPSG:4326"
+}

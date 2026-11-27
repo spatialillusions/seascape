@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "real_windows_read_lock_retried",
+    "locked_progress_does_not_abort_and_recovers",
+    "critical_receipt_remains_strict",
+    "concurrent_writers_have_unique_temporary_files",
+    "fully_land_core_skips",
+    "surveyed_lake_prevents_land_skip",
+    "coastline_prevents_land_skip",
+    "global_mercator_tile_roundoff_does_not_block_deep_skip",
+    "real_coverage_gap_still_rejected",
+    "distant_continent_bbox_does_not_block_open_ocean",
+    "all_land_candidates_checked_for_small_islands",
+    "powershell_shared_read_status_works"
+  ]
+}

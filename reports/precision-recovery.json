@@ -1,0 +1,16 @@
+{
+  "status": "ready_to_resume",
+  "completed_shards_preserved": 4465,
+  "prepared_jobs_preserved": 176,
+  "failed_job": "prepare-4-3-3",
+  "failed_job_replay": true,
+  "old_fingerprint": "cd907f7dbb3360d1eb4a82d8501e396451a50450b39bbdab49d1b2120f736590",
+  "new_fingerprint": "fbc4e2e7f0d6ec7ff366c68577ba6c19f4619589392cbd2ae8534cce9caf0024",
+  "total_prepared_jobs": 177,
+  "raw_archive_modified": false,
+  "high_zoom_archives_modified": false,
+  "automatic_world_restart": false,
+  "tests": "reports/precision-recovery-tests.json",
+  "actual_geometry_regression": "reports/precision-fixture-test.json",
+  "backup": "validation/precision-recovery-before"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "sent",
+  "sent_utc": "2026-11-25T10:56:33.329551+00:00",
+  "destination_title": "OSM Seacharts generation",
+  "destination_thread_id": "01a19ce4-3ede-76c0-befd-948a1c533f0a",
+  "handoff": "reports/nautical-integration-handoff.md",
+  "depth_release": "reports/world-release.json",
+  "depth_mapbundle_sha256": "b8898bf95d3f1e75ef6f5f108c1f7b805d985ad3898a352c325cc5167a4c712d",
+  "new_osm_input_at_handoff": "E:/osm/planet-261116.osm.pbf",
+  "new_osm_header_report": "reports/new-osm-planet-header.json",
+  "scope": "New nautical planet plus portable repeatable combined-MapBundle pipeline; reuse completed depth"
+}

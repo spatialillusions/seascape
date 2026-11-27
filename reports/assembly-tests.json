@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "real_coastal_cells": [
+    "8-136-76",
+    "8-141-75"
+  ],
+  "parallel_worker_limit_tested": 2,
+  "completed_high_zoom_payloads_compared_byte_for_byte": 1768,
+  "reference_decoder_counts_and_levels_match": true,
+  "checkpoint_reuse_and_full_assembly_resume": true,
+  "damaged_output_rebuilt": true,
+  "stop_request_honored": true,
+  "disjoint_overview_ownership": true,
+  "duplicate_addresses_rejected": true,
+  "forty_input_batched_merge_passed": true,
+  "shared_precision_seams_and_island_holes_checked": true,
+  "invalid_depth_zoom_and_white_id_fixtures_rejected": true,
+  "mapbundle_crc_and_embedded_pmtiles_verified": true,
+  "test_work": "validation/assembly-tests/run-clugoev2",
+  "production_world_not_started": true,
+  "validation_index_corruption_rebuilt": true,
+  "powershell_progress_display_checked": true,
+  "original_encoder_default_commands_unchanged": true,
+  "overview_cap_bytes": 8388608
+}

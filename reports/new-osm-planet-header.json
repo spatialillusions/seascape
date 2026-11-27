@@ -1,0 +1,14 @@
+{
+  "path_at_inspection": "E:\\osm\\planet-261116.osm.pbf",
+  "bytes": 95941737359,
+  "header_read": "passed",
+  "validation_scope": "Header only; full-file checksum and entity validation not performed",
+  "options": {
+    "generator": "planet-dump-ng 1.2.4",
+    "osmosis_replication_timestamp": "2026-11-16T01:00:05Z",
+    "osmosis_replication_sequence_number": "",
+    "osmosis_replication_base_url": ""
+  },
+  "bbox": "(-180.0000000/-90.0000000 180.0000000/90.0000000)",
+  "has_multiple_object_versions": false
+}

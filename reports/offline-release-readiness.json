@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "world_release": "reports/world-release.json",
+  "final_mapbundle": "work/output/world-depth.mapbundle",
+  "production_code_config_fingerprint": "bff57893c1c89eb13c63e2136ac1fcaf7021988ce1e329b3be9fe2d22ad09151",
+  "completed_shards": 4465,
+  "planned_shards": 4465
+}
