@@ -7,7 +7,7 @@ if '--worker' not in sys.argv:
     env=environment(WORK)
     raise SystemExit(subprocess.run([str(ROOT/'runtime/python/python.exe'),'-u',str(Path(__file__).resolve()),'--worker'],env=env,cwd=WORK/'state').returncode)
 
-contract=json.loads(Path('D:/nautical-charts/coastline/contract.json').read_text())
+contract=json.loads((ROOT.parent/'nautical-charts/coastline/contract.json').read_text())
 assert contract['status']=='passed'
 master=Path(contract['master']['path'])
 def digest(path):

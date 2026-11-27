@@ -1,4 +1,0 @@
-# New Zealand Coastal LiDAR (LINZ 3D Coastal Mapping) topo-bathy — CC-BY-4.0. The public
-# bucket root, listed on the weekly cron; the `dem_1m` filter keeps only the finest
-# bare-earth + seabed COGs (dropping dsm surface models and coarser dem_2m/10m).
-https://nz-coastal.s3.ap-southeast-2.amazonaws.com/

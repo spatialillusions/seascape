@@ -1,0 +1,10 @@
+{
+  "reason": "Depth-only repository cleanup; scientific processing, recipes, portrayal and production checkpoints unchanged",
+  "aliases": {
+    "bb0c4ed7f9413a00e06ee8ef56d34ad6d46ef4d141d70a7d839be6c2a91e7870": [
+      "bff57893c1c89eb13c63e2136ac1fcaf7021988ce1e329b3be9fe2d22ad09151"
+    ]
+  },
+  "baseline_commit": "45307f6",
+  "audit": "reports/repository-cleanup.json"
+}

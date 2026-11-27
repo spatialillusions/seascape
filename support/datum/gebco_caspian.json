@@ -1,0 +1,8 @@
+{
+  "reference_surface_elevation_m": -28,
+  "reference": "Historical source lake level, not present-day water level",
+  "operation": "normalized_elevation = GEBCO_MSL_elevation - (-28m) inside canonical Caspian only",
+  "source": "https://www.gebco.net/data_and_products/gridded_bathymetry_data/documents/gebco_08.pdf",
+  "valid_cells": 2311927,
+  "master": "shared frozen OSM coastline"
+}

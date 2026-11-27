@@ -1,0 +1,26 @@
+{
+  "nodes": {
+    "BathyElliv2.1_ATL_ZH.glhi": 178944,
+    "BathyElliv2.1_MED_ZH.glhi": 32844
+  },
+  "total_px": 1154409,
+  "res": 0.005,
+  "max_node_km": 8.0,
+  "size": [
+    3565,
+    2015
+  ],
+  "bounds": [
+    -7.59,
+    41.265,
+    10.235,
+    51.34
+  ],
+  "reference_min": -6.917465686798096,
+  "reference_max": 0.46782150864601135,
+  "bathyelli": "https://services.data.shom.fr/INSPIRE/telechargement/prepackageGroup/BATHYELLI_2_1_PACK_DL/prepackage/BATHYELLI_ZH_ell_V2_1/file/BATHYELLI_ZH_ell_V2_1.7z",
+  "geoids": {
+    "fr_ign_RAF20.tif": 0.181,
+    "fr_ign_RAC23.tif": 0.346
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "format": "nautical-shared-coastline-v1",
+  "status": "passed",
+  "frozen_utc": "2026-11-11T06:35:27.404694+00:00",
+  "master": {
+    "path": "D:\\nautical-charts\\coastline\\source\\planet-261026-plus-osm-correction.gpkg",
+    "sha256": "85afd02031935979210a058ae32424fffd4f842f42cfb871418190f8513d5f91",
+    "bytes": 1441685504,
+    "layer": "land_polygons",
+    "crs": "EPSG:3857"
+  },
+  "source": {
+    "planet": "planet-261026",
+    "planet_path": "D:/osm/planet-261026.osm.pbf",
+    "planet_md5": "77397f0ffeb2dae22e56fda30b1f36aa",
+    "selected_path": "D:\\osm\\nautical-planet-261026.osm.pbf",
+    "selected_sha256": "6af29d313df060239e400f8a27f1a6f79e1fefd93798aa8a29f82e7fb9095489",
+    "selection_code_sha256": "06646cd552312b74704c603f6f9e69e6da5b33bc1b2ef2bdc395695ba595351d",
+    "licensing": "OpenStreetMap contributors; ODbL",
+    "coastline_snapshot": "planet-261026 plus the pinned OSM way1571863572/v1 correction from2026-10-26T03:06:00Z",
+    "corrections": [
+      {
+        "upstream_url": "https://api.openstreetmap.org/api/0.6/way/1571863572/full",
+        "retrieved_utc": "2026-11-10T13:33:08.051804+00:00",
+        "way_id": 1571863572,
+        "version": 1,
+        "timestamp": "2026-10-26T03:06:00Z",
+        "xml_sha256": "bef6772a363c09141863ca327e89dc58d33319eae0bae906d1e3c3cc048711da",
+        "patch_pbf_sha256": "a650d319f112d090c05dacf4272721c9a23eff2aab3637c61367b6fab6ee21de",
+        "added_ways": 1,
+        "added_nodes": 0,
+        "endpoint_nodes": [
+          7441011408,
+          14319888594
+        ],
+        "endpoint_coordinates_versions_equal_original": true,
+        "geometry_note": "The actual upstream OSM correction has two nodes and is a straight approximately512.776m segment. It is adopted as the explicit upstream mapping correction, not as a locally invented or surveyed shoreline. Original planet and nautical selection are unchanged.",
+        "base_selected_sha256": "6af29d313df060239e400f8a27f1a6f79e1fefd93798aa8a29f82e7fb9095489"
+      }
+    ],
+    "coastline_input_path": "D:\\osm\\coastline-source-261026-plus-correction.osm.pbf",
+    "coastline_input_sha256": "299f3cdf2023f151c6271398244245551a01b59093bc24d4717d2fabce3a2faf"
+  },
+  "preprocessing": {
+    "tool": "OSMCoastline 2.3.1; Ubuntu package 2.3.1-1build2; libosmium 2.17.1; external GPLv3+ tool, not incorporated into the independent renderer/profile source",
+    "command": "osmcoastline --verbose --srs=3857 --max-points=0 --close-distance=0 --gdal-driver=GPKG --output-database=master.gpkg coastline-source-261026-plus-correction.osm.pbf",
+    "simplification": 0,
+    "split": false,
+    "close_distance": 0,
+    "antarctica": "Standard tool Mercator-domain closure; artificial domain edges excluded from drawn shore",
+    "upstream_download_attempt": "Original osmdata host unreachable. Mapki is reachable, but lists split water rather than complete land polygons; its inputs were not mixed into this master."
+  },
+  "definition": {
+    "land": "Full-resolution assembled natural=coastline land polygons; no inland-lake holes inferred",
+    "sea": "Cell/domain minus the same master land polygons; inland waters require a separate explicit policy",
+    "shoreline": "Boundary of those exact polygons, excluding artificial world-domain closures",
+    "native_stored_zoom": 13,
+    "mvt_extent": 4096,
+    "planetiler_render_maxzoom": 13,
+    "planetiler_shoreline_tolerance": 0,
+    "planetiler_shoreline_min_pixel_size": 0,
+    "shoreline_minzoom": 7,
+    "chunking": "At most 2000 vertices per line chunk; shared endpoints; no coordinate/length modification",
+    "grid": "Web Mercator global XYZ origin; final 4096-unit quantization only",
+    "depth_requirement": "No independent outer-coast simplification; validate native z13 and display overzoom against the reference; raster-derived contours must be constrained to this vector sea mask"
+  },
+  "validation": {
+    "report": "global-validation-corrected.json",
+    "land_polygons": 833651,
+    "errors": 0,
+    "geometry_valid": true,
+    "continental_ocean_samples": [
+      {
+        "name": "Europe",
+        "lon": 10,
+        "lat": 48,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Africa",
+        "lon": 20,
+        "lat": 0,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Asia",
+        "lon": 100,
+        "lat": 35,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "North America",
+        "lon": -100,
+        "lat": 40,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "South America",
+        "lon": -60,
+        "lat": -10,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Australia",
+        "lon": 134,
+        "lat": -25,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Antarctica",
+        "lon": 0,
+        "lat": -82,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Gotland",
+        "lon": 18.6,
+        "lat": 57.5,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Atlantic",
+        "lon": -30,
+        "lat": 0,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      },
+      {
+        "name": "Pacific",
+        "lon": -150,
+        "lat": 20,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      },
+      {
+        "name": "Indian Ocean",
+        "lon": 80,
+        "lat": -20,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      },
+      {
+        "name": "Baltic",
+        "lon": 20,
+        "lat": 58,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      },
+      {
+        "name": "Arctic",
+        "lon": 0,
+        "lat": 80,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      },
+      {
+        "name": "Lake Superior remains non-marine",
+        "lon": -87.5,
+        "lat": 47.7,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Lake Baikal remains non-marine",
+        "lon": 108,
+        "lat": 53.5,
+        "expected_land": true,
+        "actual_land": true,
+        "passed": true
+      },
+      {
+        "name": "Explicit OSM Caspian coastal water",
+        "lon": 50,
+        "lat": 42,
+        "expected_land": false,
+        "actual_land": false,
+        "passed": true
+      }
+    ],
+    "source_graph_open_endpoints": 0,
+    "rejected_preliminary_master_sha256": "3014ca9c19baa09abe433bd2af7c610b06b2aed80becac96579202841d78b3a1"
+  },
+  "reference": {
+    "status": "pending",
+    "area": "Stockholm outer archipelago"
+  }
+}

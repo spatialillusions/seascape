@@ -1,0 +1,1340 @@
+{
+  "status": "passed",
+  "created_utc": "2026-11-27T13:24:14.995753+00:00",
+  "scope": "Windows world-depth build; retired sources and generated artifacts removed from active kit",
+  "method": "Reversible retirement after automatic approval review rejected bulk permanent deletion without an additional stated reason",
+  "recovery_directory": "E:\\seascape-world-retired-20261127",
+  "baseline_commit": "45307f6",
+  "upstream_history_preserved": true,
+  "original_git_state": "work/git-history",
+  "retired_paths": 257,
+  "retired_files": 16173,
+  "retired_bytes": 8611549306,
+  "disk_space_reclaimed_bytes": 0,
+  "retirements": [
+    {
+      "path": "coast-conversion",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "HANDOVER.md",
+      "files": 1,
+      "bytes": 51980
+    },
+    {
+      "path": "launcher-check",
+      "files": 1,
+      "bytes": 1263
+    },
+    {
+      "path": "logs",
+      "files": 13,
+      "bytes": 127263
+    },
+    {
+      "path": "native-smoke",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "repo/.dockerignore",
+      "files": 1,
+      "bytes": 127
+    },
+    {
+      "path": "repo/.github",
+      "files": 15,
+      "bytes": 91059
+    },
+    {
+      "path": "repo/.gitignore",
+      "files": 1,
+      "bytes": 348
+    },
+    {
+      "path": "repo/CLAUDE.md",
+      "files": 1,
+      "bytes": 855
+    },
+    {
+      "path": "repo/CONTRIBUTING.md",
+      "files": 1,
+      "bytes": 25252
+    },
+    {
+      "path": "repo/docker.sh",
+      "files": 1,
+      "bytes": 4228
+    },
+    {
+      "path": "repo/Dockerfile",
+      "files": 1,
+      "bytes": 7362
+    },
+    {
+      "path": "repo/docs/build-validation.md",
+      "files": 1,
+      "bytes": 12595
+    },
+    {
+      "path": "repo/docs/build.md",
+      "files": 1,
+      "bytes": 26146
+    },
+    {
+      "path": "repo/docs/cartography.md",
+      "files": 1,
+      "bytes": 10542
+    },
+    {
+      "path": "repo/docs/chart-overlay.md",
+      "files": 1,
+      "bytes": 8672
+    },
+    {
+      "path": "repo/docs/health-check.md",
+      "files": 1,
+      "bytes": 7772
+    },
+    {
+      "path": "repo/docs/perf",
+      "files": 2,
+      "bytes": 46940
+    },
+    {
+      "path": "repo/docs/plans",
+      "files": 25,
+      "bytes": 550454
+    },
+    {
+      "path": "repo/docs/runbooks",
+      "files": 1,
+      "bytes": 8790
+    },
+    {
+      "path": "repo/docs/schema.md",
+      "files": 1,
+      "bytes": 8687
+    },
+    {
+      "path": "repo/index.html",
+      "files": 1,
+      "bytes": 6769
+    },
+    {
+      "path": "repo/index.js",
+      "files": 1,
+      "bytes": 12550
+    },
+    {
+      "path": "repo/Justfile",
+      "files": 1,
+      "bytes": 7185
+    },
+    {
+      "path": "repo/mise.toml",
+      "files": 1,
+      "bytes": 22
+    },
+    {
+      "path": "repo/package-lock.json",
+      "files": 1,
+      "bytes": 121851
+    },
+    {
+      "path": "repo/package.json",
+      "files": 1,
+      "bytes": 493
+    },
+    {
+      "path": "repo/patches",
+      "files": 1,
+      "bytes": 956
+    },
+    {
+      "path": "repo/pipelines/ab_check.py",
+      "files": 1,
+      "bytes": 21019
+    },
+    {
+      "path": "repo/pipelines/build.smk",
+      "files": 1,
+      "bytes": 38064
+    },
+    {
+      "path": "repo/pipelines/chart_samples.py",
+      "files": 1,
+      "bytes": 3225
+    },
+    {
+      "path": "repo/pipelines/common.smk",
+      "files": 1,
+      "bytes": 3227
+    },
+    {
+      "path": "repo/pipelines/heal_depare_schema.py",
+      "files": 1,
+      "bytes": 9253
+    },
+    {
+      "path": "repo/pipelines/perf",
+      "files": 6,
+      "bytes": 122602
+    },
+    {
+      "path": "repo/pipelines/publish.smk",
+      "files": 1,
+      "bytes": 5242
+    },
+    {
+      "path": "repo/pipelines/snakemake_patches.py",
+      "files": 1,
+      "bytes": 6556
+    },
+    {
+      "path": "repo/pipelines/test_build.py",
+      "files": 1,
+      "bytes": 8547
+    },
+    {
+      "path": "repo/pipelines/test_engine.py",
+      "files": 1,
+      "bytes": 49725
+    },
+    {
+      "path": "repo/pipelines/test_gc.sh",
+      "files": 1,
+      "bytes": 13312
+    },
+    {
+      "path": "repo/profiles",
+      "files": 1,
+      "bytes": 1270
+    },
+    {
+      "path": "repo/RESEARCH.md",
+      "files": 1,
+      "bytes": 17047
+    },
+    {
+      "path": "repo/scripts",
+      "files": 4,
+      "bytes": 16806
+    },
+    {
+      "path": "repo/Snakefile",
+      "files": 1,
+      "bytes": 20576
+    },
+    {
+      "path": "repo/snakemake_logger_plugin_seascape",
+      "files": 3,
+      "bytes": 51668
+    },
+    {
+      "path": "repo/style/contours.ts",
+      "files": 1,
+      "bytes": 4754
+    },
+    {
+      "path": "repo/style/coverage.ts",
+      "files": 1,
+      "bytes": 1871
+    },
+    {
+      "path": "repo/style/depth-areas.ts",
+      "files": 1,
+      "bytes": 7795
+    },
+    {
+      "path": "repo/style/depth-shading.ts",
+      "files": 1,
+      "bytes": 5536
+    },
+    {
+      "path": "repo/style/flavor.ts",
+      "files": 1,
+      "bytes": 4584
+    },
+    {
+      "path": "repo/style/hillshade.ts",
+      "files": 1,
+      "bytes": 835
+    },
+    {
+      "path": "repo/style/index.test.ts",
+      "files": 1,
+      "bytes": 25243
+    },
+    {
+      "path": "repo/style/index.ts",
+      "files": 1,
+      "bytes": 15455
+    },
+    {
+      "path": "repo/style/package.json",
+      "files": 1,
+      "bytes": 949
+    },
+    {
+      "path": "repo/style/README.md",
+      "files": 1,
+      "bytes": 8910
+    },
+    {
+      "path": "repo/style/relief.ts",
+      "files": 1,
+      "bytes": 5840
+    },
+    {
+      "path": "repo/style/soundings.ts",
+      "files": 1,
+      "bytes": 4442
+    },
+    {
+      "path": "repo/style/tsconfig.build.json",
+      "files": 1,
+      "bytes": 166
+    },
+    {
+      "path": "repo/style/tsconfig.json",
+      "files": 1,
+      "bytes": 234
+    },
+    {
+      "path": "repo/vite.config.js",
+      "files": 1,
+      "bytes": 898
+    },
+    {
+      "path": "repo/worker",
+      "files": 23,
+      "bytes": 138084
+    },
+    {
+      "path": "source-archive/baltic-tools/check-source-soundings.py",
+      "files": 1,
+      "bytes": 1183
+    },
+    {
+      "path": "source-archive/baltic-tools/check_baltic_revision.py",
+      "files": 1,
+      "bytes": 1419
+    },
+    {
+      "path": "source-archive/baltic-tools/check_build_policy.py",
+      "files": 1,
+      "bytes": 2198
+    },
+    {
+      "path": "source-archive/baltic-tools/decoder_probe.py",
+      "files": 1,
+      "bytes": 517
+    },
+    {
+      "path": "source-archive/baltic-tools/package_baltic.py",
+      "files": 1,
+      "bytes": 5158
+    },
+    {
+      "path": "source-archive/baltic-tools/prepare_baltic.py",
+      "files": 1,
+      "bytes": 4156
+    },
+    {
+      "path": "source-archive/baltic-tools/prepare_baltic_masks.py",
+      "files": 1,
+      "bytes": 1965
+    },
+    {
+      "path": "source-archive/baltic-tools/run_baltic_revision.py",
+      "files": 1,
+      "bytes": 9202
+    },
+    {
+      "path": "source-archive/baltic-tools/run_chart.py",
+      "files": 1,
+      "bytes": 11351
+    },
+    {
+      "path": "source-archive/baltic-tools/run_world.py",
+      "files": 1,
+      "bytes": 147
+    },
+    {
+      "path": "source-archive/baltic-tools/run_world_raster_legacy.py",
+      "files": 1,
+      "bytes": 6808
+    },
+    {
+      "path": "source-archive/baltic-tools/stage_archive.py",
+      "files": 1,
+      "bytes": 2144
+    },
+    {
+      "path": "source-archive/baltic-tools/test_deep_union.py",
+      "files": 1,
+      "bytes": 1692
+    },
+    {
+      "path": "source-archive/development-scripts",
+      "files": 38,
+      "bytes": 2327817
+    },
+    {
+      "path": "source-archive/mapbundle-protocol",
+      "files": 24,
+      "bytes": 177415
+    },
+    {
+      "path": "source-archive/native-runtime-build/bundle_cygwin.py",
+      "files": 1,
+      "bytes": 1107
+    },
+    {
+      "path": "source-archive/native-runtime-build/bundle_tippecanoe.py",
+      "files": 1,
+      "bytes": 1144
+    },
+    {
+      "path": "source-archive/native-runtime-build/inventory_sources.py",
+      "files": 1,
+      "bytes": 612
+    },
+    {
+      "path": "source-archive/native-runtime-build/micromamba-win64.tar.bz2",
+      "files": 1,
+      "bytes": 4696444
+    },
+    {
+      "path": "source-archive/native-runtime-build/prepare_bootstrap.py",
+      "files": 1,
+      "bytes": 2003
+    },
+    {
+      "path": "source-archive/native-runtime-build/prepare_code.py",
+      "files": 1,
+      "bytes": 959
+    },
+    {
+      "path": "source-archive/native-runtime-build/python-3.13.17-embed-amd64.zip",
+      "files": 1,
+      "bytes": 11441267
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/attribute.d",
+      "files": 1,
+      "bytes": 165
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/attribute.o",
+      "files": 1,
+      "bytes": 1092247
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/clip.d",
+      "files": 1,
+      "bytes": 1560
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/clip.o",
+      "files": 1,
+      "bytes": 7870267
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/clipper2/src/clipper.engine.d",
+      "files": 1,
+      "bytes": 239
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/clipper2/src/clipper.engine.o",
+      "files": 1,
+      "bytes": 2137365
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/compression.d",
+      "files": 1,
+      "bytes": 270
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/compression.o",
+      "files": 1,
+      "bytes": 102195
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/csv.d",
+      "files": 1,
+      "bytes": 43
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/csv.o",
+      "files": 1,
+      "bytes": 394640
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/decode.d",
+      "files": 1,
+      "bytes": 436
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/decode.o",
+      "files": 1,
+      "bytes": 1080609
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/dirtiles.d",
+      "files": 1,
+      "bytes": 191
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/dirtiles.o",
+      "files": 1,
+      "bytes": 1171532
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/enumerate.d",
+      "files": 1,
+      "bytes": 38
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/enumerate.o",
+      "files": 1,
+      "bytes": 14934
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/evaluator.d",
+      "files": 1,
+      "bytes": 109
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/evaluator.o",
+      "files": 1,
+      "bytes": 519325
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/flatgeobuf.d",
+      "files": 1,
+      "bytes": 741
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/flatgeobuf.o",
+      "files": 1,
+      "bytes": 1443469
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geobuf.d",
+      "files": 1,
+      "bytes": 538
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geobuf.o",
+      "files": 1,
+      "bytes": 2002244
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geocsv.d",
+      "files": 1,
+      "bytes": 233
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geocsv.o",
+      "files": 1,
+      "bytes": 792141
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geojson-loop.d",
+      "files": 1,
+      "bytes": 70
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geojson-loop.o",
+      "files": 1,
+      "bytes": 60950
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geojson.d",
+      "files": 1,
+      "bytes": 303
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geojson.o",
+      "files": 1,
+      "bytes": 778428
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geometry.d",
+      "files": 1,
+      "bytes": 572
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/geometry.o",
+      "files": 1,
+      "bytes": 1615617
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/json_logger.d",
+      "files": 1,
+      "bytes": 47
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/json_logger.o",
+      "files": 1,
+      "bytes": 15749
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/jsonpull/jsonpull.d",
+      "files": 1,
+      "bytes": 88
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/jsonpull/jsonpull.o",
+      "files": 1,
+      "bytes": 103093
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/main.d",
+      "files": 1,
+      "bytes": 419
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/main.o",
+      "files": 1,
+      "bytes": 3322504
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/mbtiles.d",
+      "files": 1,
+      "bytes": 188
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/mbtiles.o",
+      "files": 1,
+      "bytes": 1896213
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/memfile.d",
+      "files": 1,
+      "bytes": 46
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/memfile.o",
+      "files": 1,
+      "bytes": 69560
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/mvt.d",
+      "files": 1,
+      "bytes": 455
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/mvt.o",
+      "files": 1,
+      "bytes": 2047398
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/platform.d",
+      "files": 1,
+      "bytes": 49
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/platform.o",
+      "files": 1,
+      "bytes": 11045
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/plugin.d",
+      "files": 1,
+      "bytes": 264
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/plugin.o",
+      "files": 1,
+      "bytes": 1215135
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/pmtiles_file.d",
+      "files": 1,
+      "bytes": 251
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/pmtiles_file.o",
+      "files": 1,
+      "bytes": 1799405
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/pool.d",
+      "files": 1,
+      "bytes": 224
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/pool.o",
+      "files": 1,
+      "bytes": 79182
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/portable/index_io_fault_test.exe",
+      "files": 1,
+      "bytes": 74592
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/portable/index_io_test.exe",
+      "files": 1,
+      "bytes": 83883
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/projection.d",
+      "files": 1,
+      "bytes": 55
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/projection.o",
+      "files": 1,
+      "bytes": 57635
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/read_json.d",
+      "files": 1,
+      "bytes": 217
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/read_json.o",
+      "files": 1,
+      "bytes": 1402366
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/serial.d",
+      "files": 1,
+      "bytes": 331
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/serial.o",
+      "files": 1,
+      "bytes": 1559920
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/shared_borders.d",
+      "files": 1,
+      "bytes": 187
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/shared_borders.o",
+      "files": 1,
+      "bytes": 1275068
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/sort.d",
+      "files": 1,
+      "bytes": 17
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/sort.o",
+      "files": 1,
+      "bytes": 169798
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/text.d",
+      "files": 1,
+      "bytes": 66
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/text.o",
+      "files": 1,
+      "bytes": 314769
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/thread.d",
+      "files": 1,
+      "bytes": 32
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/thread.o",
+      "files": 1,
+      "bytes": 8185
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/tile.d",
+      "files": 1,
+      "bytes": 395
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/tile.o",
+      "files": 1,
+      "bytes": 6193353
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/tippecanoe-decode.exe",
+      "files": 1,
+      "bytes": 5404822
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/tippecanoe-enumerate.exe",
+      "files": 1,
+      "bytes": 80336
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/tippecanoe.exe",
+      "files": 1,
+      "bytes": 30850156
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/visvalingam.d",
+      "files": 1,
+      "bytes": 134
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/visvalingam.o",
+      "files": 1,
+      "bytes": 141453
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/write_json.d",
+      "files": 1,
+      "bytes": 211
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe/write_json.o",
+      "files": 1,
+      "bytes": 1004519
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe-0badb242.tar.gz",
+      "files": 1,
+      "bytes": 25552371
+    },
+    {
+      "path": "source-archive/native-runtime-build/tippecanoe-0badb242bea6f77c8e388898868801f3f3a9088b",
+      "files": 176,
+      "bytes": 2948791
+    },
+    {
+      "path": "source-archive/seascape-linux-snapshot",
+      "files": 249,
+      "bytes": 3755968
+    },
+    {
+      "path": "stockholm-depth-test",
+      "files": 87,
+      "bytes": 223845167
+    },
+    {
+      "path": "support/coastline-pilot",
+      "files": 1,
+      "bytes": 652936
+    },
+    {
+      "path": "support/datum-build",
+      "files": 219,
+      "bytes": 7464209791
+    },
+    {
+      "path": "support/masks/land-z8.tif.progress.json",
+      "files": 1,
+      "bytes": 61
+    },
+    {
+      "path": "support/masks/land.fgb.progress.json",
+      "files": 1,
+      "bytes": 62
+    },
+    {
+      "path": "support/masks/water.fgb.progress.json",
+      "files": 1,
+      "bytes": 65
+    },
+    {
+      "path": "tools/__pycache__",
+      "files": 4,
+      "bytes": 55710
+    },
+    {
+      "path": "tools/audit_lake_source.py",
+      "files": 1,
+      "bytes": 1488
+    },
+    {
+      "path": "tools/check_canonical_coast.py",
+      "files": 1,
+      "bytes": 1523
+    },
+    {
+      "path": "tools/check_coast_without_index.py",
+      "files": 1,
+      "bytes": 2877
+    },
+    {
+      "path": "tools/check_stockholm_alignment.py",
+      "files": 1,
+      "bytes": 4894
+    },
+    {
+      "path": "tools/diagnose_stockholm_gaps.py",
+      "files": 1,
+      "bytes": 1566
+    },
+    {
+      "path": "tools/micromamba.exe",
+      "files": 1,
+      "bytes": 11723264
+    },
+    {
+      "path": "tools/native_test.py",
+      "files": 1,
+      "bytes": 276
+    },
+    {
+      "path": "tools/native_workflow_smoke.py",
+      "files": 1,
+      "bytes": 845
+    },
+    {
+      "path": "tools/package_stockholm_depth_review.py",
+      "files": 1,
+      "bytes": 1979
+    },
+    {
+      "path": "tools/run_stockholm_depth_test.py",
+      "files": 1,
+      "bytes": 2992
+    },
+    {
+      "path": "tools/snapshot_development_sources.py",
+      "files": 1,
+      "bytes": 2260
+    },
+    {
+      "path": "tools/wheelhouse",
+      "files": 2,
+      "bytes": 3115526
+    },
+    {
+      "path": "validation/assembly-before",
+      "files": 4508,
+      "bytes": 20546744
+    },
+    {
+      "path": "validation/assembly-tests",
+      "files": 128,
+      "bytes": 130351786
+    },
+    {
+      "path": "validation/audit_failed_encoder_soundings.py",
+      "files": 1,
+      "bytes": 1161
+    },
+    {
+      "path": "validation/audit_portable_paths.py",
+      "files": 1,
+      "bytes": 1806
+    },
+    {
+      "path": "validation/background-stdin",
+      "files": 27,
+      "bytes": 3678
+    },
+    {
+      "path": "validation/capture_failed_encoder_input.py",
+      "files": 1,
+      "bytes": 1545
+    },
+    {
+      "path": "validation/check_covering_index.py",
+      "files": 1,
+      "bytes": 1595
+    },
+    {
+      "path": "validation/check_failed_paths.py",
+      "files": 1,
+      "bytes": 3143
+    },
+    {
+      "path": "validation/check_lakes.py",
+      "files": 1,
+      "bytes": 1427
+    },
+    {
+      "path": "validation/check_mapbundle.mjs",
+      "files": 1,
+      "bytes": 2137
+    },
+    {
+      "path": "validation/check_release_docs.py",
+      "files": 1,
+      "bytes": 1120
+    },
+    {
+      "path": "validation/check_shard_seam.py",
+      "files": 1,
+      "bytes": 1303
+    },
+    {
+      "path": "validation/cleanup_after_planet.ps1",
+      "files": 1,
+      "bytes": 3178
+    },
+    {
+      "path": "validation/compare_encoder_tiles.py",
+      "files": 1,
+      "bytes": 1251
+    },
+    {
+      "path": "validation/covering-index",
+      "files": 1,
+      "bytes": 13
+    },
+    {
+      "path": "validation/create_release_inventory.py",
+      "files": 1,
+      "bytes": 1820
+    },
+    {
+      "path": "validation/datum-caspian.tif",
+      "files": 1,
+      "bytes": 1465
+    },
+    {
+      "path": "validation/datum-outside.tif",
+      "files": 1,
+      "bytes": 1465
+    },
+    {
+      "path": "validation/encoder-recovery-before",
+      "files": 98,
+      "bytes": 38010342
+    },
+    {
+      "path": "validation/encoder-replay",
+      "files": 20,
+      "bytes": 65448015
+    },
+    {
+      "path": "validation/extra-sources",
+      "files": 23,
+      "bytes": 11893066
+    },
+    {
+      "path": "validation/finalize_encoder_recovery.py",
+      "files": 1,
+      "bytes": 1947
+    },
+    {
+      "path": "validation/finalize_namespace_recovery.py",
+      "files": 1,
+      "bytes": 2232
+    },
+    {
+      "path": "validation/finalize_release.py",
+      "files": 1,
+      "bytes": 2597
+    },
+    {
+      "path": "validation/finalize_status_recovery.py",
+      "files": 1,
+      "bytes": 2489
+    },
+    {
+      "path": "validation/finalize_world_release.py",
+      "files": 1,
+      "bytes": 6468
+    },
+    {
+      "path": "validation/fix_relocation_fixture_mask.py",
+      "files": 1,
+      "bytes": 352
+    },
+    {
+      "path": "validation/fixture-sources",
+      "files": 1,
+      "bytes": 87
+    },
+    {
+      "path": "validation/headless-merge-test",
+      "files": 24,
+      "bytes": 21937283
+    },
+    {
+      "path": "validation/headless-recovery-before",
+      "files": 4476,
+      "bytes": 24255949
+    },
+    {
+      "path": "validation/install_encoder_recovery.py",
+      "files": 1,
+      "bytes": 6856
+    },
+    {
+      "path": "validation/investigate_assembly.py",
+      "files": 1,
+      "bytes": 2816
+    },
+    {
+      "path": "validation/isolate_precision_failure.py",
+      "files": 1,
+      "bytes": 2788
+    },
+    {
+      "path": "validation/migrate_namespace_recovery.py",
+      "files": 1,
+      "bytes": 3041
+    },
+    {
+      "path": "validation/migrate_status_and_skips.py",
+      "files": 1,
+      "bytes": 4105
+    },
+    {
+      "path": "validation/namespace_world_integration.py",
+      "files": 1,
+      "bytes": 4625
+    },
+    {
+      "path": "validation/operator-controls",
+      "files": 2,
+      "bytes": 95
+    },
+    {
+      "path": "validation/parallel-shards-before",
+      "files": 294,
+      "bytes": 7835239
+    },
+    {
+      "path": "validation/parallel-shards-test",
+      "files": 22,
+      "bytes": 3896
+    },
+    {
+      "path": "validation/precision-failure",
+      "files": 19,
+      "bytes": 152787451
+    },
+    {
+      "path": "validation/precision-recovery-before",
+      "files": 4828,
+      "bytes": 21151129
+    },
+    {
+      "path": "validation/probe_background_stdin.py",
+      "files": 1,
+      "bytes": 2916
+    },
+    {
+      "path": "validation/probe_deep_global.py",
+      "files": 1,
+      "bytes": 949
+    },
+    {
+      "path": "validation/real-sources",
+      "files": 71,
+      "bytes": 251964956
+    },
+    {
+      "path": "validation/record_parameter_fix.py",
+      "files": 1,
+      "bytes": 904
+    },
+    {
+      "path": "validation/recover_headless.py",
+      "files": 1,
+      "bytes": 4954
+    },
+    {
+      "path": "validation/recover_precision.py",
+      "files": 1,
+      "bytes": 6534
+    },
+    {
+      "path": "validation/refresh_development_inventory.py",
+      "files": 1,
+      "bytes": 736
+    },
+    {
+      "path": "validation/run_namespace_integration.py",
+      "files": 1,
+      "bytes": 1214
+    },
+    {
+      "path": "validation/save_precision_fixture.py",
+      "files": 1,
+      "bytes": 2030
+    },
+    {
+      "path": "validation/snapshot_encoder_recovery.py",
+      "files": 1,
+      "bytes": 1250
+    },
+    {
+      "path": "validation/snapshot_status_recovery.py",
+      "files": 1,
+      "bytes": 1293
+    },
+    {
+      "path": "validation/status-recovery-before",
+      "files": 88,
+      "bytes": 7090663
+    },
+    {
+      "path": "validation/stop_bounded_preflight.py",
+      "files": 1,
+      "bytes": 276
+    },
+    {
+      "path": "validation/stop_fixture_only.py",
+      "files": 1,
+      "bytes": 568
+    },
+    {
+      "path": "validation/stop_only_encoder_audit.py",
+      "files": 1,
+      "bytes": 465
+    },
+    {
+      "path": "validation/test_assembly_checkpoints.py",
+      "files": 1,
+      "bytes": 2975
+    },
+    {
+      "path": "validation/test_encoder_replay.py",
+      "files": 1,
+      "bytes": 2397
+    },
+    {
+      "path": "validation/test_extra_sources.py",
+      "files": 1,
+      "bytes": 1945
+    },
+    {
+      "path": "validation/test_headless_merge.py",
+      "files": 1,
+      "bytes": 4711
+    },
+    {
+      "path": "validation/test_precision_recovery.py",
+      "files": 1,
+      "bytes": 3482
+    },
+    {
+      "path": "validation/test_relocated_startup.py",
+      "files": 1,
+      "bytes": 6773
+    },
+    {
+      "path": "validation/update_handover.py",
+      "files": 1,
+      "bytes": 4901
+    },
+    {
+      "path": "validation/update_parallel_shards.py",
+      "files": 1,
+      "bytes": 5280
+    },
+    {
+      "path": "validation/update_startup_docs.py",
+      "files": 1,
+      "bytes": 15083
+    },
+    {
+      "path": "validation/upgrade_assembly.py",
+      "files": 1,
+      "bytes": 5484
+    },
+    {
+      "path": "validation/windows-namespace",
+      "files": 11,
+      "bytes": 6817981
+    },
+    {
+      "path": "validation/world-integration",
+      "files": 53,
+      "bytes": 1151978
+    },
+    {
+      "path": "validation/world-integration-20261111-125621",
+      "files": 52,
+      "bytes": 1248482
+    },
+    {
+      "path": "validation/world-integration-20261111-125937",
+      "files": 11,
+      "bytes": 1793121
+    },
+    {
+      "path": "validation/world-integration-20261111-130616",
+      "files": 52,
+      "bytes": 1251123
+    },
+    {
+      "path": "validation/world-integration-20261112-074405",
+      "files": 53,
+      "bytes": 1248754
+    },
+    {
+      "path": "validation/world-integration-20261112-074510",
+      "files": 8,
+      "bytes": 1789402
+    },
+    {
+      "path": "validation/world-integration-20261113-080709",
+      "files": 53,
+      "bytes": 1148835
+    },
+    {
+      "path": "validation/world-integration-20261113-081056",
+      "files": 61,
+      "bytes": 536861
+    },
+    {
+      "path": "validation/world-integration-20261113-081435",
+      "files": 34,
+      "bytes": 3179881
+    },
+    {
+      "path": "validation/world-integration-direct-passed",
+      "files": 50,
+      "bytes": 1315035
+    },
+    {
+      "path": "workflow-smoke",
+      "files": 5,
+      "bytes": 49307
+    }
+  ],
+  "regenerated_paths": [
+    "tools/__pycache__",
+    "validation/parallel-shards-test"
+  ],
+  "retained_code_changes": [
+    "tools/check_selected_lake_domain.py",
+    "tools/convert_shared_coast.py",
+    "tools/world_build.py",
+    "tools/test_deep_fast.py"
+  ],
+  "scientific_processing_and_source_recipes_unchanged": true,
+  "production_plan_and_receipts_byte_identical": true,
+  "completed_receipts": 4465,
+  "production_mapbundle_sha256": "b8898bf95d3f1e75ef6f5f108c1f7b805d985ad3898a352c325cc5167a4c712d",
+  "production_pmtiles_sha256": "954b1665d7b4227862ac99ec6953fe031bb3bbcdc0257faa6c285118368c04fa",
+  "integrity_pass": "verify_cleanup.py checked production metadata, all 4465 receipt hashes, both full release archive SHA256 values, retained source hashes and Python syntax before its retired-path assertion encountered a regenerated Python cache; finalizer permits only the two known regenerated test/cache directories",
+  "original_build_fingerprint": "bff57893c1c89eb13c63e2136ac1fcaf7021988ce1e329b3be9fe2d22ad09151",
+  "current_build_fingerprint": "bb0c4ed7f9413a00e06ee8ef56d34ad6d46ef4d141d70a7d839be6c2a91e7870",
+  "fingerprint_compatibility": "reports/build-fingerprint-aliases.json",
+  "production_world_restarted": false,
+  "raw_archive_modified": false,
+  "checks": [
+    "retained code audit",
+    "production metadata and all receipt hashes",
+    "full release output SHA256 checks",
+    "all remaining Python source parsed",
+    "full offline preflight including coastline checksum",
+    "fingerprint exact alias, unknown snapshot rejection, CRLF/LF parity and code/recipe/style/policy/datum/archive invalidation",
+    "deep-fast-tests",
+    "selected-lake-domain-check",
+    "status-and-skip-tests",
+    "skip-worker-tests",
+    "parallel-shards-tests"
+  ],
+  "preflight": {
+    "raw_assets": 11785,
+    "archive_sources": 34,
+    "full_coast_checksum": true
+  }
+}

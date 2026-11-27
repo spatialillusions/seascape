@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "source_master": "D:\\nautical-charts\\coastline\\source\\planet-261026-plus-osm-correction.gpkg",
+  "source_sha256": "85afd02031935979210a058ae32424fffd4f842f42cfb871418190f8513d5f91",
+  "output": "D:\\seascape-world\\support\\coastline\\land.fgb",
+  "sha256": "d3f4a5a3b34b36f97663163900b779f24362b65f179ef3904d753d1d7f00f104",
+  "features": 833651,
+  "crs": "EPSG:3857",
+  "indexed": true,
+  "every_feature_wkb_identical": true,
+  "simplification": 0
+}

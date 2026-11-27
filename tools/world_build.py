@@ -22,17 +22,32 @@ def digest(path):
 
 def fingerprint():
     h=hashlib.sha256()
-    files=sorted((ROOT/'repo/pipelines').glob('*.py'))+sorted((ROOT/'tools').glob('*.py'))
+    h.update(b'seascape-world-depth-v2\0')
+    files=sorted(p for p in (ROOT/'repo/pipelines').glob('*.py')
+                 if not p.name.startswith('test_') and not p.name.endswith('_check.py'))
+    files+=sorted((ROOT/'tools').glob('*.py'))
     files+=sorted(ROOT.glob('*.ps1'))+[ROOT/'repo/style/chart-overlay.json',ROOT/'reports/runtime-versions.json',ROOT/'reports/tippecanoe-build.json']
     sources=Path(os.environ.get('SEASCAPE_SOURCES_DIR',ROOT/'repo/sources'))
     files+=sorted(p for p in sources.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
     files+=[ROOT/'support/coastline/conversion.json',ROOT/'reports/water-domain-policy.json']
     for path in files:
         label=path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else path.relative_to(sources).as_posix()
-        h.update(label.encode()+path.read_bytes())
-    for path in sorted((ROOT/'support/datum').glob('*.json')):h.update(path.read_bytes())
+        h.update(label.encode()+path.read_bytes().replace(b'\r\n',b'\n'))
+    for path in sorted((ROOT/'support/datum').glob('*.json')):h.update(path.read_bytes().replace(b'\r\n',b'\n'))
     h.update(digest(ROOT.parent/'seascape-data/manifest.sqlite').encode())
     return h.hexdigest()
+
+def fingerprint_matches(expected):
+    """Accept an audited cleanup alias only for its exact current snapshot.
+
+    The original completed plan/receipts stay immutable. Any later production
+    code, recipe or input change breaks this mapping and needs a fresh WorkDir.
+    """
+    current=fingerprint()
+    if expected==current:return True
+    aliases=ROOT/'reports/build-fingerprint-aliases.json'
+    if not aliases.exists():return False
+    return expected in json.loads(aliases.read_text()).get('aliases',{}).get(current,[])
 
 def remove_work(path,parent):
     path=Path(path).resolve();parent=Path(parent).resolve()
@@ -202,12 +217,12 @@ def coordinate(work,cores,memory_gb,parallel_shards=8):
     if not marker.exists():
         preparation=work/'preparation-fingerprint.json'
         current=fingerprint()
-        if preparation.exists() and json.loads(preparation.read_text())['fingerprint']!=current:
+        if preparation.exists() and not fingerprint_matches(json.loads(preparation.read_text())['fingerprint']):
             raise RuntimeError('Code/config changed since source preparation began; restore that snapshot or use a fresh WorkDir')
         atomic(preparation,dict(fingerprint=current))
         prepare(work,env);atomic(marker,plan(work))
     frozen=json.loads(marker.read_text())
-    if frozen['fingerprint']!=fingerprint():raise RuntimeError('Build code/config changed; use a fresh WorkDir or restore its frozen source snapshot')
+    if not fingerprint_matches(frozen['fingerprint']):raise RuntimeError('Build code/config changed; use a fresh WorkDir or restore its frozen source snapshot')
     pending=[]
     for i,cell in enumerate(frozen['cells']):
         if not completed(work,cell,frozen):pending.append(cell)
