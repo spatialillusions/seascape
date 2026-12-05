@@ -95,7 +95,13 @@ checkouts. An exact compatibility record permits the completed release to
 retain its original plan and receipts after cleanup; later code/input changes
 still require a fresh work directory.
 
-Git lives at the kit root and retains the upstream history. Commit `45307f6`
+Git lives at the kit root and retains the upstream history. Our maintained
+Windows kit is published from `local/chart-overlay` in our own fork;
+see [FORK-WORKFLOW.md](FORK-WORKFLOW.md) for Desktop fork behavior, remote
+protection and verification. The root [LICENSE](LICENSE) preserves the upstream
+BSD terms; separately licensed encoder/source components retain their notices.
+
+Commit `45307f6`
 preserves the portable tree before cleanup. The original index, staged/unstaged
 patches and an upstream bundle are also in `work/git-history`. Removed legacy
 source remains available in that baseline commit.

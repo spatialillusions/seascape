@@ -4,3 +4,4 @@
 *.md text eol=lf
 *.json text eol=lf
 *.pbf binary
+.githooks/* text eol=lf

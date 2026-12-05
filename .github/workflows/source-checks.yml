@@ -1,0 +1,16 @@
+name: Portable source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source-fixtures:
+    runs-on: windows-latest
+    env:
+      PYTHONPATH: tools
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python validation/check_git_sources.py
+      - run: python validation/test_fingerprint.py

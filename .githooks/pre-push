@@ -1,0 +1,12 @@
+#!/bin/sh
+# Keep this independent Windows kit in our fork. No network request is made here.
+case "$2" in
+  https://github.com/spatialillusions/seascape|https://github.com/spatialillusions/seascape.git|git@github.com:spatialillusions/seascape.git)
+    exit 0
+    ;;
+  *)
+    echo "Push refused: this checkout publishes only to spatialillusions/seascape." >&2
+    echo "The openwatersio upstream is for explicit fetch/comparison only." >&2
+    exit 1
+    ;;
+esac

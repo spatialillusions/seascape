@@ -2,7 +2,14 @@
 /runtime/
 /work/
 /logs/
-/support/
+/support/*
+!/support/coastline/
+/support/coastline/*
+!/support/coastline/conversion.json
+!/support/coastline/source-contract.json
+!/support/datum/
+/support/datum/*
+!/support/datum/*.json
 /coast-conversion/
 /launcher-check/
 /native-smoke/
@@ -30,3 +37,20 @@ node_modules/
 *.7z
 *.pmtiles
 *.mapbundle
+
+# Raw geodata and secrets must stay out of any source directory.
+*.pbf
+!source-archive/baltic-tools/assets/*.pbf
+*.mbtiles
+*.gpkg
+*.sqlite
+*.sqlite-*
+*.tif
+*.tiff
+*.vrt
+*.fgb
+*.part
+*.partial
+.env
+.env.*
+!.env.example
