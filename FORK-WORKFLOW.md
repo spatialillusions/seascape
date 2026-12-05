@@ -6,6 +6,12 @@ purposes** fork behavior; the working release branch is `local/chart-overlay`.
 The upstream default branch contains a different repository layout and must not
 replace this Windows kit by switching branches in the production checkout.
 
+To obtain this maintained tree explicitly, clone our release branch:
+
+```powershell
+git clone --branch local/chart-overlay https://github.com/spatialillusions/seascape.git
+```
+
 `origin` is our fork under `spatialillusions`; pushes and branch tracking target
 that fork. The versioned `.githooks/pre-push` guard allows only our fork; enable
 it on a new clone with `git config core.hooksPath .githooks`.
