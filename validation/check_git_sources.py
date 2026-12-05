@@ -11,6 +11,8 @@ DATA = {'.mapbundle', '.pmtiles', '.mbtiles', '.pbf', '.gpkg', '.sqlite', '.db',
 
 def problem(name, size):
     path = Path(name)
+    if set(path.parts[:-1]) & {'work', 'runtime', 'node_modules', 'output', 'dist', 'builds'}:
+        return 'generated/runtime directory'
     glyph = (name.startswith('resources/fonts/') or
              name.startswith('source-archive/baltic-tools/assets/')) and path.suffix == '.pbf'
     if size > 2 * 1024 * 1024:

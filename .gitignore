@@ -2,6 +2,11 @@
 /runtime/
 /work/
 /logs/
+work/
+logs/
+output/
+dist/
+builds/
 /support/*
 !/support/coastline/
 /support/coastline/*
